@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Large CAD archives (attach to GitHub Releases instead)
+*.step
+*.stp
+*.zip
+
+# OS / IDE
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
